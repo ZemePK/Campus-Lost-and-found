@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+.DS_Store
+.env
+.env.*
+data.json
+*.log
+dist/
